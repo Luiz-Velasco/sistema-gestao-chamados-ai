@@ -1,0 +1,9 @@
+D:\sistema-gestao-chamados-ai\src\main\java\com\empresa\helpdesk\HelpDeskApplication.java
+D:\sistema-gestao-chamados-ai\src\main\java\com\empresa\helpdesk\repository\TicketRepository.java
+D:\sistema-gestao-chamados-ai\src\main\java\com\empresa\helpdesk\service\TicketService.java
+D:\sistema-gestao-chamados-ai\src\main\java\com\empresa\helpdesk\config\DataInitializer.java
+D:\sistema-gestao-chamados-ai\src\main\java\com\empresa\helpdesk\domain\enums\TicketStatus.java
+D:\sistema-gestao-chamados-ai\src\main\java\com\empresa\helpdesk\domain\enums\TicketPriority.java
+D:\sistema-gestao-chamados-ai\src\main\java\com\empresa\helpdesk\domain\dto\TicketDTO.java
+D:\sistema-gestao-chamados-ai\src\main\java\com\empresa\helpdesk\controller\TicketController.java
+D:\sistema-gestao-chamados-ai\src\main\java\com\empresa\helpdesk\domain\entity\Ticket.java
